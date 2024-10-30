@@ -1,5 +1,7 @@
 import gdb.printing
 
+import utils.transport
+import utils.session
 class OutcomeBasicOutcomePrinter(object):
     """Print an outcome::basic_outcome<T>"""
 
